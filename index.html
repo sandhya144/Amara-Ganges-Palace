@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Favicon: gold A monogram (inline SVG data-URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F172A'/%3E%3Ctext x='16' y='23' font-family='Playfair Display, serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23D4AF37'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <title>Amara Ganges Palace — Luxury 5-Star Riverside Hotel in Varanasi | Book Direct</title>
+  <meta name="description" content="Amara Ganges Palace — a 5-star riverside luxury hotel in Varanasi. 250+ rooms, award-winning spa, infinity pool, fine dining & sacred Ganges views. Book direct for the best deals." />
+  <meta name="keywords" content="luxury hotel Varanasi, riverside 5-star hotel, book direct hotel deals, Amara Ganges Palace, heritage hotel Varanasi, spa hotel, Ganges view rooms" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Amara Ganges Palace — Where Timeless Luxury Meets the Sacred Ganges" />
+  <meta property="og:description" content="5-star riverside sanctuary in the heart of Varanasi — 250+ rooms, award-winning spa, and views that stay with you forever." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.amaragangespalace.com" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Amara Ganges Palace — Luxury 5-Star Riverside Hotel in Varanasi" />
+  <meta name="twitter:description" content="5-star riverside sanctuary in the heart of Varanasi — 250+ rooms, award-winning spa, and views that stay with you forever." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80" />
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+
+  <!-- Google Fonts: Playfair Display + Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- JSON-LD structured data: schema.org/Hotel -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Amara Ganges Palace",
+    "description": "5-star riverside luxury hotel in Varanasi with 250+ rooms, award-winning spa, infinity pool, and fine dining.",
+    "starRating": { "@type": "Rating", "ratingValue": "5" },
+    "priceRange": "₹₹₹₹",
+    "telephone": "+91 98765 43210",
+    "email": "reservations@amaragangespalace.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ganga Ghat Road",
+      "addressLocality": "Varanasi",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "221001",
+      "addressCountry": "IN"
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Free WiFi" },
+      { "@type": "LocationFeatureSpecification", "name": "Infinity Pool" },
+      { "@type": "LocationFeatureSpecification", "name": "Award-Winning Spa" },
+      { "@type": "LocationFeatureSpecification", "name": "Fine Dining Restaurant" },
+      { "@type": "LocationFeatureSpecification", "name": "Airport Pickup" },
+      { "@type": "LocationFeatureSpecification", "name": "24x7 Concierge" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============ PAGE LOADER ============ -->
+  <div id="loader" class="loader">
+    <div class="loader__ring"></div>
+    <span class="loader__text">AMARA</span>
+  </div>
+
+  <!-- ============ SCROLL PROGRESS BAR ============ -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="header" class="header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="logo" aria-label="Amara Ganges Palace home">
+        <svg class="logo__mark" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M17 4c-1.5 3-3 5-5 7 1.2-.5 2.5-.8 3.5-.8v15c0 1.5-1 2.5-2.5 3h8c-1.5-.5-2.5-1.5-2.5-3v-15c1 0 2.3.3 3.5.8-2-2-3.5-4-5-7z" fill="#D4AF37"/>
+          <line x1="6" y1="28" x2="28" y2="28" stroke="#D4AF37" stroke-width="1.2"/>
+        </svg>
+        <span class="logo__word">AMARA</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#rooms" class="nav__link">Rooms</a></li>
+        <li><a href="#amenities" class="nav__link">Amenities</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn--gold nav__cta">Book Now</a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-panel">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile slide-in panel -->
+    <div class="nav-panel" id="nav-panel" aria-hidden="true">
+      <button class="nav-panel__close" id="nav-close" aria-label="Close menu">&times;</button>
+      <a href="#home" class="nav-panel__link">Home</a>
+      <a href="#rooms" class="nav-panel__link">Rooms</a>
+      <a href="#amenities" class="nav-panel__link">Amenities</a>
+      <a href="#gallery" class="nav-panel__link">Gallery</a>
+      <a href="#testimonials" class="nav-panel__link">Testimonials</a>
+      <a href="#contact" class="nav-panel__link">Contact</a>
+      <a href="#contact" class="btn btn--gold nav-panel__cta">Book Now</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="hero__bg" id="hero-bg"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__overline" data-aos="fade-up">AMARA GANGES PALACE &bull; VARANASI</p>
+        <h1 class="hero__title" data-aos="fade-up" data-aos-delay="100">Where Timeless Luxury Meets the Sacred Ganges</h1>
+        <p class="hero__sub" data-aos="fade-up" data-aos-delay="200">5-star riverside sanctuary in the heart of Varanasi — 250+ rooms, award-winning spa, and views that stay with you forever.</p>
+        <div class="hero__actions" data-aos="fade-up" data-aos-delay="300">
+          <a href="#contact" class="btn btn--gold btn--ripple">Book Now</a>
+          <a href="#rooms" class="btn btn--glass btn--ripple">Explore Rooms</a>
+        </div>
+      </div>
+
+      <!-- Floating booking widget -->
+      <div class="booking glass" data-aos="zoom-in" data-aos-delay="500">
+        <h3 class="booking__title">Check Availability</h3>
+        <div class="booking__grid">
+          <label class="booking__field">
+            <span>Check-in</span>
+            <input type="date" id="check-in" />
+          </label>
+          <label class="booking__field">
+            <span>Check-out</span>
+            <input type="date" id="check-out" />
+          </label>
+          <label class="booking__field">
+            <span>Guests</span>
+            <select id="guests">
+              <option>1 Guest</option>
+              <option selected>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5+ Guests</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn--gold btn--ripple booking__btn" id="check-availability">Check Availability</button>
+      </div>
+
+      <!-- Scroll-down indicator -->
+      <a href="#why" class="scroll-indicator" aria-label="Scroll down">
+        <span class="scroll-indicator__mouse"><span class="scroll-indicator__dot"></span></span>
+      </a>
+    </section>
+
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section id="why" class="section section--light">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">WHY AMARA</span>
+          <h2 class="section-head__title">Crafted for the Discerning Traveller</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="feature-card__icon"><i class="fa-solid fa-bed"></i></div>
+            <h3>Luxury Rooms</h3>
+            <p>250+ thoughtfully designed rooms & suites with heritage detailing.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="feature-card__icon"><i class="fa-solid fa-wifi"></i></div>
+            <h3>Free WiFi</h3>
+            <p>High-speed fibre internet in every room and public space.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="feature-card__icon"><i class="fa-solid fa-plane"></i></div>
+            <h3>Airport Pickup</h3>
+            <p>Complimentary chauffeured transfer from Lal Bahadur Shastri Airport.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="feature-card__icon"><i class="fa-solid fa-water"></i></div>
+            <h3>River View</h3>
+            <p>Uninterrupted vistas of the sacred Ganges from select suites.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="feature-card__icon"><i class="fa-solid fa-utensils"></i></div>
+            <h3>Fine Dining Restaurant</h3>
+            <p>Authentic Banarasi thali to global cuisine by award-winning chefs.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="80">
+            <div class="feature-card__icon"><i class="fa-solid fa-person-swimming"></i></div>
+            <h3>Infinity Pool</h3>
+            <p>A riverside infinity pool that melts into the horizon at dusk.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="160">
+            <div class="feature-card__icon"><i class="fa-solid fa-spa"></i></div>
+            <h3>Award-Winning Spa</h3>
+            <p>Ayurvedic rituals and holistic therapies in serene treatment suites.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="feature-card__icon"><i class="fa-solid fa-bell-concierge"></i></div>
+            <h3>24×7 Concierge</h3>
+            <p>Personalised service around the clock — from temple darshan to dinner.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ROOMS ============ -->
+    <section id="rooms" class="section">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">OUR ROOMS</span>
+          <h2 class="section-head__title">Suites & Residences</h2>
+        </div>
+        <div class="rooms-grid">
+
+          <article class="room-card" data-aos="fade-up">
+            <div class="room-card__img">
+              <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=80" alt="Ganga View Deluxe room with a plush bed and riverside window" width="600" height="400" loading="lazy" />
+              <span class="room-card__price">₹8,500<small>/night</small></span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__name">Ganga View Deluxe</h3>
+              <div class="room-card__meta">
+                <span><i class="fa-solid fa-star"></i> 4.7</span>
+                <span><i class="fa-solid fa-ruler-combined"></i> 380 sq ft</span>
+                <span><i class="fa-solid fa-user-group"></i> 2 Guests</span>
+              </div>
+              <div class="room-card__chips">
+                <span>WiFi</span><span>AC</span><span>River View</span><span>Breakfast</span>
+              </div>
+              <a href="#contact" class="btn btn--gold btn--ripple room-card__btn">Book This Room</a>
+            </div>
+          </article>
+
+          <article class="room-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="room-card__img">
+              <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" alt="Heritage Suite with vintage furniture and a private balcony" width="600" height="400" loading="lazy" />
+              <span class="room-card__price">₹14,000<small>/night</small></span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__name">Heritage Suite</h3>
+              <div class="room-card__meta">
+                <span><i class="fa-solid fa-star"></i> 4.8</span>
+                <span><i class="fa-solid fa-ruler-combined"></i> 550 sq ft</span>
+                <span><i class="fa-solid fa-user-group"></i> 3 Guests</span>
+              </div>
+              <div class="room-card__chips">
+                <span>Balcony</span><span>Minibar</span><span>Bathtub</span><span>Butler Service</span>
+              </div>
+              <a href="#contact" class="btn btn--gold btn--ripple room-card__btn">Book This Room</a>
+            </div>
+          </article>
+
+          <article class="room-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="room-card__img">
+              <img src="https://images.unsplash.com/photo-1590490360182-c33d5773343e?auto=format&fit=crop&w=1200&q=80" alt="Royal Palace Room with king bed and Ganges view" width="600" height="400" loading="lazy" />
+              <span class="room-card__price">₹19,500<small>/night</small></span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__name">Royal Palace Room</h3>
+              <div class="room-card__meta">
+                <span><i class="fa-solid fa-star"></i> 4.9</span>
+                <span><i class="fa-solid fa-ruler-combined"></i> 650 sq ft</span>
+                <span><i class="fa-solid fa-user-group"></i> 4 Guests</span>
+              </div>
+              <div class="room-card__chips">
+                <span>Private Lounge</span><span>King Bed</span><span>Ganges View</span>
+              </div>
+              <a href="#contact" class="btn btn--gold btn--ripple room-card__btn">Book This Room</a>
+            </div>
+          </article>
+
+          <article class="room-card" data-aos="fade-up">
+            <div class="room-card__img">
+              <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80" alt="Presidential Suite with private pool and dining room" width="600" height="400" loading="lazy" />
+              <span class="room-card__price">₹35,000<small>/night</small></span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__name">Presidential Suite</h3>
+              <div class="room-card__meta">
+                <span><i class="fa-solid fa-star"></i> 5.0</span>
+                <span><i class="fa-solid fa-ruler-combined"></i> 1100 sq ft</span>
+                <span><i class="fa-solid fa-user-group"></i> 4 Guests</span>
+              </div>
+              <div class="room-card__chips">
+                <span>Private Pool</span><span>Dining Room</span><span>Butler</span>
+              </div>
+              <a href="#contact" class="btn btn--gold btn--ripple room-card__btn">Book This Room</a>
+            </div>
+          </article>
+
+          <article class="room-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="room-card__img">
+              <img src="https://images.unsplash.com/photo-1505693416388-ac5ce0680682?auto=format&fit=crop&w=1200&q=80" alt="Executive Business Room with work desk and city view" width="600" height="400" loading="lazy" />
+              <span class="room-card__price">₹9,800<small>/night</small></span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__name">Executive Business Room</h3>
+              <div class="room-card__meta">
+                <span><i class="fa-solid fa-star"></i> 4.6</span>
+                <span><i class="fa-solid fa-ruler-combined"></i> 400 sq ft</span>
+                <span><i class="fa-solid fa-user-group"></i> 2 Guests</span>
+              </div>
+              <div class="room-card__chips">
+                <span>Work Desk</span><span>Fast WiFi</span><span>City View</span>
+              </div>
+              <a href="#contact" class="btn btn--gold btn--ripple room-card__btn">Book This Room</a>
+            </div>
+          </article>
+
+          <article class="room-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="room-card__img">
+              <img src="https://images.unsplash.com/photo-1568084680786-a84f91d1153c?auto=format&fit=crop&w=1200&q=80" alt="Garden Cottage with private garden and soaking tub" width="600" height="400" loading="lazy" />
+              <span class="room-card__price">₹11,200<small>/night</small></span>
+            </div>
+            <div class="room-card__body">
+              <h3 class="room-card__name">Garden Cottage</h3>
+              <div class="room-card__meta">
+                <span><i class="fa-solid fa-star"></i> 4.7</span>
+                <span><i class="fa-solid fa-ruler-combined"></i> 480 sq ft</span>
+                <span><i class="fa-solid fa-user-group"></i> 3 Guests</span>
+              </div>
+              <div class="room-card__chips">
+                <span>Private Garden</span><span>Soaking Tub</span><span>Breakfast</span>
+              </div>
+              <a href="#contact" class="btn btn--gold btn--ripple room-card__btn">Book This Room</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FACILITIES ============ -->
+    <section id="amenities" class="section section--light">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">FACILITIES</span>
+          <h2 class="section-head__title">World-Class Amenities</h2>
+        </div>
+        <div class="facility-grid">
+          <div class="facility-card" data-aos="zoom-in"><i class="fa-solid fa-dumbbell"></i><span>Gym</span></div>
+          <div class="facility-card" data-aos="zoom-in" data-aos-delay="60"><i class="fa-solid fa-spa"></i><span>Spa</span></div>
+          <div class="facility-card" data-aos="zoom-in" data-aos-delay="120"><i class="fa-solid fa-person-swimming"></i><span>Swimming Pool</span></div>
+          <div class="facility-card" data-aos="zoom-in" data-aos-delay="180"><i class="fa-solid fa-utensils"></i><span>Restaurant</span></div>
+          <div class="facility-card" data-aos="zoom-in"><i class="fa-solid fa-martini-glass-citrus"></i><span>Rooftop Dining</span></div>
+          <div class="facility-card" data-aos="zoom-in" data-aos-delay="60"><i class="fa-solid fa-users"></i><span>Conference Hall</span></div>
+          <div class="facility-card" data-aos="zoom-in" data-aos-delay="120"><i class="fa-solid fa-shirt"></i><span>Laundry Service</span></div>
+          <div class="facility-card" data-aos="zoom-in" data-aos-delay="180"><i class="fa-solid fa-square-parking"></i><span>Valet Parking</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">GALLERY</span>
+          <h2 class="section-head__title">A Glimpse of Amara</h2>
+        </div>
+        <div class="gallery" id="gallery">
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Grand luxury hotel exterior at dusk" width="400" height="500" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Elegant deluxe room interior" width="400" height="300" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80" alt="Infinity pool overlooking the river" width="400" height="500" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=80" alt="Serene spa treatment room" width="400" height="300" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1517248135467-331d6db5bf5e?auto=format&fit=crop&w=800&q=80" alt="Fine-dining restaurant table setting" width="400" height="300" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Riverside ghat at sunrise in Varanasi" width="400" height="500" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1551882547-ff40c63fe595?auto=format&fit=crop&w=800&q=80" alt="Opulent hotel lobby with chandeliers" width="400" height="300" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Rooftop dining with string lights at night" width="400" height="500" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1534438327276-148e5f5b1d3e?auto=format&fit=crop&w=800&q=80" alt="Modern hotel gym with equipment" width="400" height="300" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1518609878373-06d0b5ba7a4f?auto=format&fit=crop&w=800&q=80" alt="Grand conference hall with stage seating" width="400" height="300" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Heritage suite with vintage decor" width="400" height="500" loading="lazy" /></div>
+          <div class="gallery__item" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1602002418082-a4443e081e87?auto=format&fit=crop&w=800&q=80" alt="Luxury bathroom with soaking tub" width="400" height="300" loading="lazy" /></div>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox__close" id="lightbox-close" aria-label="Close gallery">&times;</button>
+        <button class="lightbox__prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <img class="lightbox__img" id="lightbox-img" src="" alt="Gallery image enlarged view" />
+        <button class="lightbox__next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="testimonials" class="section section--light">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">GUEST STORIES</span>
+          <h2 class="section-head__title">Loved by Our Guests</h2>
+        </div>
+        <div class="carousel" id="carousel" data-aos="fade-up">
+          <div class="carousel__track" id="carousel-track">
+
+            <article class="testimonial">
+              <div class="testimonial__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial__quote">"From the moment our car pulled into the portico, every detail felt considered. The butler arranged a private sunrise boat ride on the Ganges — a morning we will never forget."</p>
+              <div class="testimonial__author">
+                <img src="https://images.unsplash.com/photo-1500648766831-d9d8c54ba814?auto=format&fit=crop&w=200&q=80" alt="Portrait of Rajesh Khanna" width="56" height="56" loading="lazy" />
+                <div><strong>Rajesh Khanna</strong><span>Mumbai, India</span></div>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <div class="testimonial__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial__quote">"Our Ganga View Deluxe room overlooked the ghats. Waking up to the sound of temple bells and the river mist was pure magic. The spa is the best I have experienced in India."</p>
+              <div class="testimonial__author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Portrait of Sarah Mitchell" width="56" height="56" loading="lazy" />
+                <div><strong>Sarah Mitchell</strong><span>London, UK</span></div>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <div class="testimonial__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial__quote">"We booked the Heritage Suite for our honeymoon. The rose-petal bath, private balcony dinner, and the staff's warmth made it feel like the palace was ours alone. Truly five-star."</p>
+              <div class="testimonial__author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Portrait of Ananya Iyer" width="56" height="56" loading="lazy" />
+                <div><strong>Ananya Iyer</strong><span>Bengaluru, India</span></div>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <div class="testimonial__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial__quote">"I travel for work constantly and the Executive Business Room was perfect — fast WiFi, a proper desk, and a city view that kept me grounded. The conference hall handled our 80-person event flawlessly."</p>
+              <div class="testimonial__author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Portrait of David Chen" width="56" height="56" loading="lazy" />
+                <div><strong>David Chen</strong><span>Singapore</span></div>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <div class="testimonial__stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+              <p class="testimonial__quote">"A family vacation with three generations — and everyone was delighted. The kids loved the pool, my parents loved the temple tours arranged by the concierge, and the rooftop dinner was unforgettable."</p>
+              <div class="testimonial__author">
+                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&q=80" alt="Portrait of Meera Patel" width="56" height="56" loading="lazy" />
+                <div><strong>Meera Patel</strong><span>Ahmedabad, India</span></div>
+              </div>
+            </article>
+
+          </div>
+          <button class="carousel__arrow carousel__arrow--prev" id="carousel-prev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="carousel__arrow carousel__arrow--next" id="carousel-next" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="carousel__dots" id="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATISTICS ============ -->
+    <section id="stats" class="section section--dark">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat" data-aos="fade-up">
+            <span class="stat__num" data-count="5000" data-suffix="+">0</span>
+            <span class="stat__label">Happy Guests</span>
+          </div>
+          <div class="stat" data-aos="fade-up" data-aos-delay="100">
+            <span class="stat__num" data-count="250" data-suffix="+">0</span>
+            <span class="stat__label">Luxury Rooms</span>
+          </div>
+          <div class="stat" data-aos="fade-up" data-aos-delay="200">
+            <span class="stat__num" data-count="4.9" data-suffix="★" data-decimals="1">0</span>
+            <span class="stat__label">Average Rating</span>
+          </div>
+          <div class="stat" data-aos="fade-up" data-aos-delay="300">
+            <span class="stat__num" data-count="15" data-suffix="+">0</span>
+            <span class="stat__label">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEARBY ATTRACTIONS ============ -->
+    <section id="attractions" class="section">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">NEARBY</span>
+          <h2 class="section-head__title">Explore Varanasi</h2>
+        </div>
+        <div class="attraction-grid">
+          <article class="attraction-card" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1561361513-2d000a50f026?auto=format&fit=crop&w=800&q=80" alt="Kashi Vishwanath Temple golden spire" width="400" height="260" loading="lazy" />
+            <div class="attraction-card__body">
+              <h3>Kashi Vishwanath Temple</h3>
+              <span><i class="fa-solid fa-location-dot"></i> 1.2 km &middot; 5 min drive</span>
+            </div>
+          </article>
+          <article class="attraction-card" data-aos="fade-up" data-aos-delay="80">
+            <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80" alt="Dashashwamedh Ghat at evening aarti" width="400" height="260" loading="lazy" />
+            <div class="attraction-card__body">
+              <h3>Dashashwamedh Ghat</h3>
+              <span><i class="fa-solid fa-location-dot"></i> 0.8 km &middot; 10 min walk</span>
+            </div>
+          </article>
+          <article class="attraction-card" data-aos="fade-up" data-aos-delay="160">
+            <img src="https://images.unsplash.com/photo-1564507592333-c606574516b1?auto=format&fit=crop&w=800&q=80" alt="Bharat Kala Bhavan museum gallery" width="400" height="260" loading="lazy" />
+            <div class="attraction-card__body">
+              <h3>Bharat Kala Bhavan Museum</h3>
+              <span><i class="fa-solid fa-location-dot"></i> 3 km &middot; 12 min drive</span>
+            </div>
+          </article>
+          <article class="attraction-card" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1602216056096-9bfe30f2060c?auto=format&fit=crop&w=800&q=80" alt="Godowlia Market bustling street with shops" width="400" height="260" loading="lazy" />
+            <div class="attraction-card__body">
+              <h3>Godowlia Market</h3>
+              <span><i class="fa-solid fa-location-dot"></i> 1.5 km &middot; 7 min drive</span>
+            </div>
+          </article>
+          <article class="attraction-card" data-aos="fade-up" data-aos-delay="80">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61d1095781?auto=format&fit=crop&w=800&q=80" alt="Lal Bahadur Shastri Airport runway at dusk" width="400" height="260" loading="lazy" />
+            <div class="attraction-card__body">
+              <h3>Lal Bahadur Shastri Airport</h3>
+              <span><i class="fa-solid fa-location-dot"></i> 24 km &middot; 45 min drive</span>
+            </div>
+          </article>
+          <article class="attraction-card" data-aos="fade-up" data-aos-delay="160">
+            <img src="https://images.unsplash.com/photo-1474487540416-6b5b4b9a6f2c?auto=format&fit=crop&w=800&q=80" alt="Varanasi Junction railway station entrance" width="400" height="260" loading="lazy" />
+            <div class="attraction-card__body">
+              <h3>Varanasi Junction Railway Station</h3>
+              <span><i class="fa-solid fa-location-dot"></i> 6 km &middot; 20 min drive</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section section--light">
+      <div class="container container--narrow">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">FAQ</span>
+          <h2 class="section-head__title">Questions, Answered</h2>
+        </div>
+        <div class="accordion" id="accordion">
+
+          <div class="accordion__item" data-aos="fade-up">
+            <button class="accordion__header" aria-expanded="false" aria-controls="faq-1">
+              <span>What are the check-in and check-out times?</span>
+              <i class="fa-solid fa-plus accordion__icon"></i>
+            </button>
+            <div class="accordion__panel" id="faq-1" role="region">
+              <p>Check-in is from 2:00 PM and check-out is by 12:00 noon. Early check-in and late check-out can be arranged subject to availability — please mention your requirement at the time of booking.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item" data-aos="fade-up">
+            <button class="accordion__header" aria-expanded="false" aria-controls="faq-2">
+              <span>What is the cancellation policy?</span>
+              <i class="fa-solid fa-plus accordion__icon"></i>
+            </button>
+            <div class="accordion__panel" id="faq-2" role="region">
+              <p>Free cancellation is available up to 48 hours before your check-in date for most rates. Within 48 hours, the first night's charge applies. Some promotional rates are non-refundable — this is clearly shown at booking.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item" data-aos="fade-up">
+            <button class="accordion__header" aria-expanded="false" aria-controls="faq-3">
+              <span>Do you offer airport pickup?</span>
+              <i class="fa-solid fa-plus accordion__icon"></i>
+            </button>
+            <div class="accordion__panel" id="faq-3" role="region">
+              <p>Yes. We provide complimentary chauffeured airport transfer for all suite bookings, and a chargeable transfer for other room categories. Share your flight details 24 hours in advance and our concierge will handle the rest.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item" data-aos="fade-up">
+            <button class="accordion__header" aria-expanded="false" aria-controls="faq-4">
+              <span>Is breakfast included in the room rate?</span>
+              <i class="fa-solid fa-plus accordion__icon"></i>
+            </button>
+            <div class="accordion__panel" id="faq-4" role="region">
+              <p>A complimentary breakfast buffet is included with most room categories. Our spread features live counters, Banarasi specialities, and continental options. You can also add breakfast to any room at the time of booking.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item" data-aos="fade-up">
+            <button class="accordion__header" aria-expanded="false" aria-controls="faq-5">
+              <span>What payment methods do you accept?</span>
+              <i class="fa-solid fa-plus accordion__icon"></i>
+            </button>
+            <div class="accordion__panel" id="faq-5" role="region">
+              <p>We accept all major credit and debit cards, UPI, net banking, and cash. For corporate bookings we can raise an invoice with GST. A refundable security deposit may be requested at check-in.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item" data-aos="fade-up">
+            <button class="accordion__header" aria-expanded="false" aria-controls="faq-6">
+              <span>What is the child policy?</span>
+              <i class="fa-solid fa-plus accordion__icon"></i>
+            </button>
+            <div class="accordion__panel" id="faq-6" role="region">
+              <p>Children up to 6 years stay free in the parent's room using existing bedding. Children aged 7 to 12 are charged a nominal extra-bed fee. Babysitting services and a kids' activity zone are available on request.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item" data-aos="fade-up">
+            <button class="accordion__header" aria-expanded="false" aria-controls="faq-7">
+              <span>Are pets allowed?</span>
+              <i class="fa-solid fa-plus accordion__icon"></i>
+            </button>
+            <div class="accordion__panel" id="faq-7" role="region">
+              <p>We welcome well-behaved pets up to 15 kg in designated room categories. A pet fee applies and prior intimation is required at booking. Our concierge can provide a list of nearby pet-friendly walking areas.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="section-head__overline">CONTACT</span>
+          <h2 class="section-head__title">Reserve Your Stay</h2>
+        </div>
+        <div class="contact-grid">
+
+          <form class="contact-form" id="contact-form" data-aos="fade-right" novalidate>
+            <div class="form-row">
+              <label class="form-field">
+                <span>Full Name</span>
+                <input type="text" name="name" id="c-name" required placeholder="Your name" />
+              </label>
+              <label class="form-field">
+                <span>Email</span>
+                <input type="email" name="email" id="c-email" required placeholder="you@email.com" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label class="form-field">
+                <span>Phone</span>
+                <input type="tel" name="phone" id="c-phone" required placeholder="+91 ..." />
+              </label>
+              <label class="form-field">
+                <span>Message</span>
+                <input type="text" name="message" id="c-message" placeholder="Tell us about your stay" />
+              </label>
+            </div>
+            <button type="submit" class="btn btn--gold btn--ripple contact-form__btn">Send Enquiry</button>
+            <p class="form-success" id="form-success" role="status" hidden>Thank you — your enquiry has been received. Our reservations team will reach out within 24 hours.</p>
+          </form>
+
+          <div class="contact-info" data-aos="fade-left">
+            <div class="contact-info__map">
+              <iframe
+                title="Amara Ganges Palace location map"
+                src="https://www.google.com/maps?q=Varanasi+Ghats&output=embed"
+                width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <ul class="contact-info__list">
+              <li><i class="fa-solid fa-location-dot"></i> <span>Ganga Ghat Road, Varanasi, Uttar Pradesh 221001, India</span></li>
+              <li><i class="fa-solid fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+              <li><i class="fa-solid fa-envelope"></i> <a href="mailto:reservations@amaragangespalace.com">reservations@amaragangespalace.com</a></li>
+            </ul>
+            <a href="https://wa.me/919876543210" class="btn btn--gold btn--ripple contact-info__wa" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="#home" class="logo logo--light">
+          <svg class="logo__mark" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M17 4c-1.5 3-3 5-5 7 1.2-.5 2.5-.8 3.5-.8v15c0 1.5-1 2.5-2.5 3h8c-1.5-.5-2.5-1.5-2.5-3v-15c1 0 2.3.3 3.5.8-2-2-3.5-4-5-7z" fill="#D4AF37"/>
+            <line x1="6" y1="28" x2="28" y2="28" stroke="#D4AF37" stroke-width="1.2"/>
+          </svg>
+          <span class="logo__word">AMARA</span>
+        </a>
+        <p class="footer__about">Where timeless luxury meets the sacred Ganges. A 5-star riverside sanctuary in the heart of Varanasi.</p>
+        <form class="newsletter" id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Your email for exclusive offers" aria-label="Email for newsletter" required />
+          <button type="submit" class="btn btn--gold btn--ripple" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+        <p class="newsletter__success" id="newsletter-success" hidden>Subscribed — watch your inbox for Amara offers.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Connect</h4>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> Amara Ganges Palace. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> &middot; <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING BUTTONS ============ -->
+  <a href="https://wa.me/919876543210" class="float-btn float-btn--wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="tel:+919876543210" class="float-btn float-btn--call" aria-label="Call us"><i class="fa-solid fa-phone"></i></a>
+  <button class="float-btn float-btn--top" id="back-to-top" aria-label="Back to top" hidden><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Mobile sticky Book Now bar -->
+  <div class="mobile-book">
+    <a href="#contact" class="btn btn--gold btn--ripple mobile-book__btn">Book Now</a>
+  </div>
+
+  <!-- AOS + script -->
+  <script defer src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script defer src="script.js"></script>
+</body>
+</html>
